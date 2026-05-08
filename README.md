@@ -63,3 +63,4 @@ Set:
 - `components/ui` overlay UI, dashboard, waitlist
 - `lib/three` shader strings, particle generation, scene helpers
 - `lib/supabase` backend waitlist logic
+# Calofy-Landing
